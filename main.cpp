@@ -1,7 +1,9 @@
 #include <iostream>
-
 #include "src/hello.hpp"
-
+using namespace std;
 int main() {
-  // Your driver program goes here
+   cout << strcmp_case_insensitive( "apple", "banana" );
+
+
 }
+
